@@ -1,0 +1,2 @@
+# Multi-agent-AI-GitHub-PR-reviewer-LangGraph-PostgreSQL-K8-Terraform-Langfuse-Prometheus-Grafana
+Event-driven multi-agent GitHub PR review system: LangGraph + GPT-4o-mini agents for static analysis, OWASP security, architecture and style. FastAPI microservices, Celery, Redis, PostgreSQL, Docker, Kubernetes, AWS, Terraform, GitHub Actions CI/CD. Langfuse LLM tracing, Prometheus and Grafana observability. Self-learning review patterns.
